@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ys2 edits</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 0.75rem;">
+                <img src="logo.png" alt="YS2"
+                    style="height: 55px; width: 55px; border-radius: 50%; object-fit: cover; border: 2px solid #ff8c42;">
+                <span>ys2 <span>edits</span></span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="section" style="padding-top: 8rem; padding-bottom: 2rem;">
+        <div class="container">
+            <h1>Selected Work</h1>
+            <p style="color: var(--color-text-muted); max-width: 600px;">
+                A collection of my best edits across various genres.
+            </p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn btn-outline"
+                    style="padding: 0.5rem 1.5rem; font-size: 0.9rem; border-color: var(--color-white); color: var(--color-white);">All</button>
+                <button class="btn btn-outline"
+                    style="padding: 0.5rem 1.5rem; font-size: 0.9rem; border-color: transparent; color: var(--color-text-muted);">Shorts</button>
+            </div>
+
+            <div class="grid-3">
+                <div class="card" data-category="shorts">
+                    <div
+                        style="height: 400px; background-color: #222; margin-bottom: 1rem; border-radius: 4px; overflow: hidden;">
+                        <video id="vid1" style="width: 100%; height: 100%; object-fit: cover;" controls
+                            preload="metadata"></video>
+                    </div>
+                    <h3>All in One - Cristiano Ronaldo</h3>
+                    <p style="color: var(--color-primary); font-size: 0.9rem; margin-bottom: 0.5rem;">Shorts / Sports
+                    </p>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Motivational Ronaldo edit with viral
+                        appeal.</p>
+                </div>
+
+                <div class="card" data-category="shorts">
+                    <div
+                        style="height: 400px; background-color: #222; margin-bottom: 1rem; border-radius: 4px; overflow: hidden;">
+                        <video id="vid2" style="width: 100%; height: 100%; object-fit: cover;" controls
+                            preload="metadata"></video>
+                    </div>
+                    <h3>Don't Copy My Flow</h3>
+                    <p style="color: var(--color-primary); font-size: 0.9rem; margin-bottom: 0.5rem;">Shorts / Football
+                    </p>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Squid Game themed football edit.</p>
+                </div>
+
+                <div class="card" data-category="shorts">
+                    <div
+                        style="height: 400px; background-color: #222; margin-bottom: 1rem; border-radius: 4px; overflow: hidden;">
+                        <video id="vid3" style="width: 100%; height: 100%; object-fit: cover;" controls
+                            preload="metadata"></video>
+                    </div>
+                    <h3>Love in Light-Years</h3>
+                    <p style="color: var(--color-primary); font-size: 0.9rem; margin-bottom: 0.5rem;">Shorts / Emotional
+                    </p>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Emotional storytelling with cosmic
+                        vibes.</p>
+                </div>
+
+                <div class="card" data-category="shorts">
+                    <div
+                        style="height: 400px; background-color: #222; margin-bottom: 1rem; border-radius: 4px; overflow: hidden;">
+                        <video id="vid4" style="width: 100%; height: 100%; object-fit: cover;" controls
+                            preload="metadata"></video>
+                    </div>
+                    <h3>Berlin - Move Smart</h3>
+                    <p style="color: var(--color-primary); font-size: 0.9rem; margin-bottom: 0.5rem;">Shorts /
+                        Motivation</p>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Money Heist motivational edit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1rem;">
+                <img src="logo.png" alt="YS2"
+                    style="height: 70px; width: 70px; border-radius: 50%; object-fit: cover; border: 3px solid #ff8c42;">
+                <h2 class="logo" style="margin: 0;">ys2 <span>edits</span></h2>
+            </div>
+            <p style="color: var(--color-text-muted); font-size: 0.8rem;">&copy; 2024 ys2 edits. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', function () {
+            const vids = [
+                { file: 'ronaldo-edit.mp4', time: 9 },
+                { file: 'squid-game-football.mp4', time: 5.5 },
+                { file: 'love-lightyears.mp4', time: 10 },
+                { file: 'berlin-money-heist.mp4', time: 9 }
+            ];
+            vids.forEach((v, i) => {
+                const el = document.getElementById('vid' + (i + 1));
+                if (el) {
+                    el.src = v.file + '#t=' + v.time;
+                    el.load();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

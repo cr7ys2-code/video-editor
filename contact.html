@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ys2 edits</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--color-text-muted);
+            font-size: 0.9rem;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--color-surface);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            color: var(--color-white);
+            font-family: var(--font-main);
+            font-size: 1rem;
+            transition: var(--transition-fast);
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background-color: #222;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">ys2 <span>edits</span></a>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="section" style="padding-top: 8rem; padding-bottom: 2rem;">
+        <div class="container">
+            <h1>Let's Create Together</h1>
+            <p style="color: var(--color-text-muted); max-width: 600px;">
+                Have a project in mind? Fill out the form below or send me an email.
+            </p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="grid-3" style="grid-template-columns: 2fr 1fr; gap: 4rem;">
+                <div>
+                    <form action="https://formspree.io/f/xgvqroyj" method="POST" id="contact-form">
+                        <div class="grid-3" style="grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 0;">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Type / Inquiry"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+
+                <div
+                    style="background-color: var(--color-surface); padding: 2rem; border-radius: 8px; height: fit-content;">
+                    <h3 style="margin-bottom: 1.5rem;">Contact Info</h3>
+                    <div style="margin-bottom: 2rem;">
+                        <span
+                            style="display: block; color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 0.2rem;">Email</span>
+                        <a href="mailto:princys257@gmail.com"
+                            style="color: var(--color-white); font-size: 1.1rem;">princys257@gmail.com</a>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <span
+                            style="display: block; color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 0.2rem;">Socials</span>
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem;">
+                            <a href="https://www.instagram.com/ys2edits/" target="_blank"
+                                style="color: var(--color-primary);">Instagram &nearr;</a>
+                            <a href="https://youtube.com/@ys2edits?si=tgxRWpnTcIFiGy8p" target="_blank"
+                                style="color: var(--color-primary);">YouTube &nearr;</a>
+                        </div>
+                    </div>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.6;">
+                        Available for freelance worldwide.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2 class="logo" style="margin-bottom: 1rem;">ys2 <span>edits</span></h2>
+            <p style="color: var(--color-text-muted); font-size: 0.8rem;">&copy; 2024 ys2 edits. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
